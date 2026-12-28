@@ -1,6 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <queries>
         <package android:name="com.tencent.ig" />
         <package android:name="com.pubg.krmobile" />
@@ -9,13 +10,23 @@
         <package android:name="com.pubg.imobile" />
         <package android:name="com.activision.callofduty.shooter" />
         <package android:name="com.garena.game.codm" />
+        <package android:name="com.activision.callofduty.warzone" />
         <package android:name="com.dts.freefireth" />
         <package android:name="com.dts.freefiremax" />
         <package android:name="com.axlebolt.standoff2" />
         <package android:name="com.riotgames.league.wildrift" />
         <package android:name="com.mobile.legends" />
+        <package android:name="com.supercell.brawlstars" />
+        <package android:name="com.miHoYo.GenshinImpact" />
+        <package android:name="com.roblox.client" />
+        <package android:name="com.mojang.minecraftpe" />
+        <package android:name="com.levelinfinite.sgameGlobal" />
     </queries>
-    <application android:label="ADL-PeN ULTRA" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="ADL-PeN ULTRA"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
